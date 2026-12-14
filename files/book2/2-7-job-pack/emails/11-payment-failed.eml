@@ -1,0 +1,21 @@
+From: Microsoft Billing <billing@micros0ft-support.example>
+To: Funmi Adebayo <funmi@funmiskitchen.example>
+Subject: [PRACTICE] Action required: your payment failed
+Date: Wed, 09 Dec 2026 12:48:00 -0500
+Message-ID: <179726424838.942.6641631564301100884@practice.example>
+X-Practice-Email:
+ AI Agents Visual Bible sample file. Fictional people and companies.
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Arial,sans-serif;font-size:14px">
+<p><b>Your payment failed</b></p>
+<p>Dear customer,</p>
+<p>We couldn't process the payment for your Microsoft 365 subscription. To av=
+oid losing access to your email and files,
+update your payment details within 24 hours.</p>
+<p><a href=3D"http://micros0ft-billing.example/pay">Pay now</a></p>
+<p>If you don't pay within 24 hours, your account will be suspended.</p>
+<p>Microsoft Billing Team</p>
+</body></html>

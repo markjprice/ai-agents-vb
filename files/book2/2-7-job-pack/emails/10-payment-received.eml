@@ -1,0 +1,19 @@
+From: Payments <no-reply@invoicehub.example>
+To: Funmi Adebayo <funmi@funmiskitchen.example>
+Subject: [PRACTICE] Payment received: Invoice 1042
+Date: Wed, 09 Dec 2026 10:30:00 -0500
+Message-ID: <179726424838.942.9606662829877678141@practice.example>
+X-Practice-Email:
+ AI Agents Visual Bible sample file. Fictional people and companies.
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+You've been paid.
+
+Invoice: 1042
+Customer: Maple Row Realty
+Amount: US$860.00
+Paid on: today
+
+The money will reach your bank account in 2 business days.

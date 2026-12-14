@@ -1,0 +1,65 @@
+MONITORING BRIEF
+AI Agents Visual Bible, Chapter 2.1
+
+Paste this brief into your Page Watch Bot's chat. Replace the three parts in
+square brackets with the web pages you want to watch, such as rate cards,
+opening hours, job adverts, or price lists. Use public pages that don't need
+a sign-in.
+
+An example filled in by Marcus Bell follows the brief.
+
+
+==================================================
+BRIEF
+==================================================
+
+Outcome: Once a day, check these three web pages and tell me only if something
+has changed since your last check. Give me a short list of what changed, with
+a link to each page.
+
+Sources: Only these pages:
+- [web page 1]
+- [web page 2]
+- [web page 3]
+
+Limits: Don't sign in to anything. Don't fill in any forms. Don't follow links
+to other websites. If nothing changed, don't message me.
+
+Check-in points: If a page won't load, or asks you to sign in or prove you're
+human, tell me once and skip it.
+
+Definition of done:
+- All three pages were checked.
+- Each change is described in one sentence, with a link.
+- Pages that couldn't be checked are listed.
+
+
+==================================================
+EXAMPLE: MARCUS'S RATE CARD WATCH
+==================================================
+
+Marcus watches the rate cards of three video producers who compete with him
+for business clients in Columbus, Ohio. The web addresses below are
+placeholders. Replace them with real pages.
+
+Outcome: Once a day, check these three web pages and tell me only if something
+has changed since your last check. Give me a short list of what changed, with
+a link to each page. I care most about prices, package names, and minimum
+booking lengths.
+
+Sources: Only these pages:
+- https://www.company-one.example/pricing
+- https://www.company-two.example/rates
+- https://www.company-three.example/packages
+
+Limits: Don't sign in to anything. Don't fill in any forms. Don't follow links
+to other websites. If nothing changed, don't message me.
+
+Check-in points: If a page won't load, or asks you to sign in or prove you're
+human, tell me once and skip it.
+
+Definition of done:
+- All three pages were checked.
+- Each change is described in one sentence, with a link.
+- Price changes show the old price and the new price.
+- Pages that couldn't be checked are listed.

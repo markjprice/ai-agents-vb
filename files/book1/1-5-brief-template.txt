@@ -1,0 +1,64 @@
+BRIEF TEMPLATE
+AI Agents Visual Bible, Chapter 1.5
+
+Copy the template into a document, and replace each part in square brackets.
+An example brief from Marcus Bell follows the template.
+
+
+==================================================
+TEMPLATE
+==================================================
+
+Outcome: [What to produce, who it's for, and how it should look.]
+
+Sources: [The accounts, folders, files, or websites you may use. Anything to ignore.]
+
+Limits: [What you must not do. Time or usage limits.]
+
+Check-in points: [When to stop and ask me.]
+
+Definition of done:
+- [Checklist item]
+- [Checklist item]
+- [Checklist item]
+
+
+==================================================
+EXAMPLE: MARCUS'S WEEKLY COMPETITOR DIGEST
+==================================================
+
+Marcus Bell is a freelance video producer. Every Monday, he wants a short
+digest of what five production companies he competes with have changed on
+their websites. The five web addresses below are placeholders. Replace them
+with real websites if you adapt this brief.
+
+Outcome: Every Monday morning, give me a one-page digest of anything new on
+the websites of the five video production companies listed below. I compete
+with these companies for local business clients, and I'll use the digest to
+decide whether to change my prices or pitch for similar work. Use a table with
+these columns: Company, What's new, Type (new project, price change, or job
+advert), and Link. Put price changes first.
+
+Sources: Only these five websites, including their Work, Pricing, and Careers
+pages:
+- https://www.company-one.example
+- https://www.company-two.example
+- https://www.company-three.example
+- https://www.company-four.example
+- https://www.company-five.example
+Ignore their blogs, social media accounts, and any other website.
+
+Limits: Don't sign in to anything, fill in any forms, or contact any company.
+Don't follow links to other websites. Don't spend more than 15 minutes on
+this job.
+
+Check-in points: If a website won't load, or asks you to sign in or prove
+you're human, tell me in the digest and skip it. If you're not sure whether
+something is new, list it under "Not sure" instead of guessing.
+
+Definition of done:
+- All five websites were checked, or are listed as skipped with a reason.
+- Every row in the table has a link to the page where you found it.
+- Price changes show the old price and the new price, if both are shown.
+- Anything you weren't sure about is listed under "Not sure."
+- The digest fits on one page.

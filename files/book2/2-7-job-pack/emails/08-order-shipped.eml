@@ -1,0 +1,18 @@
+From: Prairie Mill Orders <orders@prairiemill.example>
+To: Funmi Adebayo <funmi@funmiskitchen.example>
+Subject: [PRACTICE] Your order 58213 has shipped
+Date: Tue, 08 Dec 2026 15:05:00 -0500
+Message-ID: <179726424838.942.11700975107387868160@practice.example>
+X-Practice-Email:
+ AI Agents Visual Bible sample file. Fictional people and companies.
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Your order has shipped.
+
+Order: 58213
+Items: 10 x Bread flour, 50 lb (23 kg)
+Expected delivery: Tuesday
+
+This is an automated message. Please don't reply.

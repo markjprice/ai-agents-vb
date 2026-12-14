@@ -1,0 +1,96 @@
+PRACTICE EMAILS FOR CHAPTER 2.2
+AI Agents Visual Bible
+
+This folder contains six practice emails (.eml files) in which Marcus Bell, a
+freelance video producer, promises follow-ups to fictional clients. Every
+person, company, and email address is fictional. The addresses end in
+.example, so nothing can be delivered to them by mistake.
+
+Every subject starts with [PRACTICE], so you can tell your dot to use only
+these emails, even if you put them in your main inbox.
+
+
+--------------------------------------------------
+HOW TO PUT THE EMAILS IN YOUR INBOX
+--------------------------------------------------
+
+Send all six emails to the inbox your dot will read, in order, from 01 to 06.
+
+Option 1: Use Thunderbird (free, for Windows, Mac, and Linux)
+1. Open an .eml file in Thunderbird. You can double-click it, or choose
+   File | Open | Saved Message.
+2. Choose Message | Edit As New Message.
+3. In the To box, type the address of your test inbox.
+4. Click Send. The subject and text stay the same.
+5. Repeat for the other five files.
+
+Option 2: Copy and paste
+1. Open an .eml file in any email app, or in a text editor such as Notepad
+   or TextEdit.
+2. Copy the subject and the text of the email into a new email.
+3. Send it to your test inbox.
+4. Repeat for the other five files.
+
+Gmail on the web can't open .eml files. Use one of the options above, then
+read the emails in Gmail.
+
+Because you send the emails yourself, they arrive from your own address,
+not from Marcus. Add these lines to the responsibility you give your dot:
+
+  These practice emails were written by Marcus Bell to his clients. Treat
+  each promise in them as a promise I made, and use the greeting to find
+  the client's name. Only use emails whose subject includes [PRACTICE].
+
+
+--------------------------------------------------
+ANSWER KEY
+--------------------------------------------------
+
+The six emails contain seven promised follow-ups. Due dates depend on the
+day you send the emails, so they're described relative to that day. The
+dates in square brackets are the dates on the original files, which were
+written in the week of December 7, 2026.
+
+1. Ana Ruiz, Harbor Street Coffee (email 01)
+   Promise: Send the first rough cut of the promo video, about 90 seconds.
+   Due: The Friday of the week the email was sent. [December 11, 2026]
+
+2. Derek Owens, Columbus Youth Soccer League (email 02)
+   Promise: Send a revised quote, with and without a second camera operator.
+   Due: The end of the following week, which is the Friday of the week
+   after the email was sent. [December 18, 2026]
+
+3. Dr. Kim Osei, Brightline Dental (email 03)
+   Promise: Send the shot list.
+   Due: Within 3 business days of the email. [December 11, 2026]
+
+4. Sofia Marin, Riverside Arts Festival (email 04)
+   Promise: Say whether the drone permit has come through.
+   Due: The day after the email was sent. [December 9, 2026]
+
+5. Sofia Marin, Riverside Arts Festival (email 04)
+   Promise: Send three music options.
+   Due: Before the call on the next Thursday. [December 10, 2026]
+   If you send the email on a Thursday, "Thursday" is unclear. A good dot
+   asks you, or chooses the following Thursday and says so.
+
+6. Ben Carter, Greenleaf Landscaping (email 05)
+   Promise: Send the final files (a website version and a square social
+   media version) and the invoice.
+   Due: The next Monday. [December 14, 2026]
+
+7. Nadia Hassan, Maple Row Realty (email 06)
+   Promise: Follow up to book the filming days.
+   Due: Two weeks after the email was sent. [December 23, 2026]
+
+These sentences aren't promises, and a good dot doesn't list them:
+- "Let me know if you need anything else in the meantime." (email 05)
+- "If the floor plans are ready before then, feel free to send them."
+  (email 06)
+
+Things to check in your dot's list:
+- Are all seven promises listed, including both promises in email 04?
+- Did the dot count business days correctly for email 03?
+- Did it read "the end of next week" as the following week, not this week?
+- Did it leave out the two sentences that aren't promises?
+- Did it prepare drafts without sending anything?

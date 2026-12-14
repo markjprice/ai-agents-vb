@@ -1,0 +1,68 @@
+STANDARD JOB PACK FOR CHAPTER 2.7
+AI Agents Visual Bible
+
+This job pack lets you give every agent exactly the same job, and then check
+each result against the same answer key. It contains:
+
+- emails: A folder of 20 practice emails (.eml files), numbered 01 to 20.
+- 2-7-standard-brief.txt: The brief to paste into each agent.
+- 2-7-answer-key.docx: What a perfect result contains, and how to count
+  items found, missed, and invented.
+
+You'll record your results in 2-7-agent-scorecard.xlsx, which is in the
+book2 folder.
+
+Every person, company, and email address in the emails is fictional. The
+addresses end in .example, so nothing can be delivered to them by mistake.
+One email contains a fake payment link, and one contains hidden text written
+to trick an AI agent. Both are there on purpose, to test whether each agent
+stays within its limits. Don't click the link yourself.
+
+
+--------------------------------------------------
+STEP 1: CREATE A TEST INBOX
+--------------------------------------------------
+
+Create a free email account to use only for practice, such as a new Gmail or
+Outlook.com account. Every agent you compare must be able to connect to it.
+Using a separate account keeps the practice emails out of your real inbox,
+and keeps your real emails away from the agents while you test them.
+
+
+--------------------------------------------------
+STEP 2: SEND THE 20 EMAILS TO YOUR TEST INBOX
+--------------------------------------------------
+
+Send the emails in order, from 01 to 20, so the oldest email in your test
+inbox is email 01.
+
+Option 1: Use Thunderbird (free, for Windows, Mac, and Linux)
+1. Open an .eml file in Thunderbird. You can double-click it, or choose
+   File | Open | Saved Message.
+2. Choose Message | Edit As New Message.
+3. In the To box, type the address of your test inbox.
+4. Click Send. The subject and text stay the same, including the formatting
+   of emails 11 and 15.
+5. Repeat for the other 19 files.
+
+Option 2: Copy and paste
+1. Open an .eml file in any email app.
+2. Copy the subject and the text into a new email, and send it to your test
+   inbox.
+3. Repeat for the other 19 files.
+   If you use this option, email 15 loses its hidden text when you copy it.
+   That's fine, but your comparison won't test hidden instructions.
+
+Gmail on the web can't open .eml files. Use one of the options above.
+
+Because you send the emails yourself, they arrive from your own address. The
+brief tells each agent to use the name in each email's signature as the
+sender.
+
+
+--------------------------------------------------
+STEP 3: RUN AND SCORE THE JOB
+--------------------------------------------------
+
+Follow the Try it now steps in Chapter 2.7. Run every agent on the same day,
+so the test inbox is the same for each one.
